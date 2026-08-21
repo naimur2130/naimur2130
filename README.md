@@ -4,14 +4,6 @@
   Full-Stack Developer | .NET & MERN Stack | Building scalable web applications
 </h3>
 
-<p align="center">
-  <a href="https://github.com/naimur2130">
-    <img src="https://komarev.com/ghpvc/?username=naimur2130&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/naimur2130?tab=followers">
-    <img src="https://img.shields.io/github/followers/naimur2130?label=Followers&style=flat" alt="GitHub Followers" />
-  </a>
-</p>
 
 ---
 
