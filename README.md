@@ -17,12 +17,18 @@
 
 ## 👨‍💻 About Me
 
-* 🔭 Currently working on **[Ecommerce-App](https://github.com/naimur2130/Ecommerce-app)**
-* 🌱 Currently learning **MERN Stack, DevOps, Docker, CI/CD, Cloud Deployment & System Architecture**
-* 👯 Looking to collaborate on **Open-source projects and interesting full-stack applications**
-* 🤝 Looking to improve my skills in **System Design, DevOps & Production-ready Architecture**
-* 💬 Ask me about **C#, ASP.NET Core, React, TypeScript, SQL Server, Git & GitHub**
+* 🔭 I’m currently working on **[Ecommerce-App](https://github.com/naimur2130/Ecommerce-app)**
+
+* 🌱 I’m currently learning **MERN Stack along with Docker, CI/CD, cloud deployment and system architecture.**
+
+* 👯 I’m looking to collaborate on **Open-source projects and interesting full-stack applications.**
+
+* 🤝 I’m looking to improve my skills in **system design, backend architecture and building production-ready applications.**
+
+* 💬 Ask me about **C#, ASP.NET Core, React, TypeScript, SQL Server, Git & GitHub.**
+
 * 📫 Reach me at **[naimurrasid@gmail.com](mailto:naimurrasid@gmail.com)**
+
 * ⚡ Fun fact: **My code works perfectly... until I show it to someone. 😭**
 
 ---
@@ -33,12 +39,15 @@
   <a href="https://linkedin.com/in/naimur-rashid-bhuiyan-907170358" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
+
   <a href="https://fb.com/naimurrashid3239" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" />
   </a>
+
   <a href="https://instagram.com/n_a_i_m_u_r" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
   </a>
+
   <a href="https://codeforces.com/profile/_na_im_ur_tripple_3" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces" height="30" width="40" />
   </a>
@@ -46,7 +55,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 ### 💻 Languages
 
@@ -54,15 +63,19 @@
   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="45" height="45" alt="C#" />
   </a>
+
   <a href="https://www.javascript.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
   </a>
+
   <a href="https://www.typescriptlang.org/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" />
   </a>
+
   <a href="https://www.w3.org/html/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />
   </a>
+
   <a href="https://www.w3.org/Style/CSS/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />
   </a>
@@ -74,12 +87,15 @@
   <a href="https://react.dev/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45" alt="React" />
   </a>
+
   <a href="https://vite.dev/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="45" height="45" alt="Vite" />
   </a>
+
   <a href="https://tailwindcss.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS" />
   </a>
+
   <a href="https://getbootstrap.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45" alt="Bootstrap" />
   </a>
@@ -91,9 +107,11 @@
   <a href="https://dotnet.microsoft.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" width="45" height="45" alt=".NET" />
   </a>
+
   <a href="https://nodejs.org/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js" />
   </a>
+
   <a href="https://expressjs.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="45" height="45" alt="Express.js" />
   </a>
@@ -105,49 +123,34 @@
   <a href="https://www.microsoft.com/en-us/sql-server/">
     <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="45" height="45" alt="SQL Server" />
   </a>
+
   <a href="https://www.mongodb.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB" />
   </a>
 </p>
 
-### 🚀 Tools & DevOps
+### 🧰 Tools & Technologies
 
 <p align="left">
   <a href="https://git-scm.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git" />
   </a>
+
   <a href="https://github.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub" />
   </a>
-  <a href="https://www.docker.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45" alt="Docker" />
-  </a>
+
   <a href="https://www.postman.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="45" height="45" alt="Postman" />
+    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45" height="45" alt="Postman" />
   </a>
-  <a href="https://azure.microsoft.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="45" height="45" alt="Azure" />
+
+  <a href="https://code.visualstudio.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" />
   </a>
-</p>
 
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=naimur2130&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="Naimur's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naimur2130&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
-
----
-
-# 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=naimur2130&hide_border=true" alt="Naimur's GitHub Streak" />
+  <a href="https://visualstudio.microsoft.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg" width="45" height="45" alt="Visual Studio" />
+  </a>
 </p>
 
 ---
@@ -155,55 +158,41 @@
 # 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=naimur2130&theme=github-compact&hide_border=true&area=true" alt="Naimur's GitHub Activity Graph" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=naimur2130&theme=github-compact&hide_border=true&area=true"
+    alt="Naimur's GitHub Contribution Graph"
+  />
 </p>
 
 ---
 
-# 💻 Commit Activity
+# 📌 Featured Project
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=naimur2130&theme=github-compact&hide_border=true&days=31&area=false" alt="Naimur's Recent Commit Activity" />
-</p>
+## 🛒 Ecommerce App
 
----
-
-## 📌 Featured Project
-
-### 🛒 Ecommerce App
-
-A full-stack e-commerce application focused on building a clean shopping experience with modern web technologies.
+A full-stack e-commerce application built while exploring modern frontend and backend development.
 
 🔗 **[View Repository](https://github.com/naimur2130/Ecommerce-app)**
 
 ---
 
-## 🧠 Current Focus
+# 🧠 Current Focus
 
-```text
-.NET & ASP.NET Core
-        │
-        ├── C# / Entity Framework Core
-        │
-        ├── SQL Server
-        │
-        ▼
-   Full-Stack Development
-        │
-        ├── MERN Stack
-        │   ├── MongoDB
-        │   ├── Express
-        │   ├── React
-        │   └── Node.js
-        │
-        ▼
-   DevOps & Cloud
-        │
-        ├── Docker
-        ├── CI/CD
-        ├── Cloud Deployment
-        └── System Architecture
-```
+<p align="center">
+  <b>.NET & ASP.NET Core</b>
+  &nbsp; • &nbsp;
+  <b>MERN Stack</b>
+  &nbsp; • &nbsp;
+  <b>REST APIs</b>
+  &nbsp; • &nbsp;
+  <b>Database Design</b>
+  &nbsp; • &nbsp;
+  <b>System Architecture</b>
+</p>
+
+<p align="center">
+  Currently expanding my knowledge of modern full-stack development and learning how to build applications that are maintainable, scalable, and production-ready.
+</p>
 
 ---
 
