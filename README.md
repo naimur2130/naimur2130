@@ -174,20 +174,24 @@ A full-stack e-commerce application built while exploring modern frontend and ba
 
 🔗 **[View Repository](https://github.com/naimur2130/Ecommerce-app)**
 
+## 🛒 Shekho
+
+A full-stack E-learning platform built while exploring ASP.NET core.
+
+🔗 **[View Repository](https://github.com/naimur2130/Shekho)**
+
 ---
 
 # 🧠 Current Focus
 
 <p align="center">
-  <b>.NET & ASP.NET Core</b>
-  &nbsp; • &nbsp;
   <b>MERN Stack</b>
-  &nbsp; • &nbsp;
-  <b>REST APIs</b>
   &nbsp; • &nbsp;
   <b>Database Design</b>
   &nbsp; • &nbsp;
   <b>System Architecture</b>
+  &nbsp; • &nbsp;
+  <b>DevOps & Cloud</b>
 </p>
 
 <p align="center">
